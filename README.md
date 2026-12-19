@@ -1,78 +1,103 @@
-<img src="https://github.com/jotavioms/jotavioms/blob/main/header.png" />
+![João Souza · @jotavioms](./assets/joao-souza.svg)
 
-### My Stacks
 <p align="center">
- <img src="https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=white"/
- <img src="https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3"/>
- <img src="https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript"/>
- <img src="https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js"/>
- <img src="https://img.shields.io/badge/PHP-black?style=flat-square&logo=php&logoColor=white"/>
- <img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=python"/>
- <img src="https://img.shields.io/badge/-Ruby-black?style=flat-square&logo=ruby"/>
- <img src="https://img.shields.io/badge/-java-black?style=flat-square&logo=java"/>
- <img src="https://img.shields.io/badge/C-black?style=flat-square&logo=c&logoColor=white"/>
- <img src="https://img.shields.io/badge/-C++-black?style=flat-square&logo=c"/>
- <img src="https://img.shields.io/badge/-Bash-black?style=flat-square&logo=gnubash"/>
- <img src="https://img.shields.io/badge/-Typescript-black?style=flat-square&logo=typescript"/>
- <img src="https://img.shields.io/badge/-React-black?style=flat-square&logo=react"/>
- <img src="https://img.shields.io/badge/-Redux-black?style=flat-square&logo=redux"/>
- <img src="https://img.shields.io/badge/-Ember.js-black?style=flat-square&logo=emberdotjs"/>
- <img src="https://img.shields.io/badge/-Angular-black?style=flat-square&logo=angular"/>
- <img src="https://img.shields.io/badge/-JQuery-black?style=flat-square&logo=jquery"/>
- <img src="https://img.shields.io/badge/-Bootstrap-black?style=flat-square&logo=bootstrap"/>
- <img src="https://img.shields.io/badge/-Formik-black?style=flat-square&logo=formik"/>
- <img src="https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest"/>
- <img src="https://img.shields.io/badge/-Selenium-black?style=flat-square&logo=selenium"/>
- <img src="https://img.shields.io/badge/-Wordpress-black?style=flat-square&logo=wordpress"/>
- <img src="https://img.shields.io/badge/-JSON-black?style=flat-square&logo=json"/>
+  <img width="402" src="https://github-readme-stats.vercel.app/api?username=jotavioms&amp;bg_color=1b1e22&amp;border_color=383f47&amp;title_color=f1f4f7&amp;text_color=c0ccd6&amp;icon_color=94b7cd&amp;border_radius=12&amp;disable_animations=true&amp;card_width=353&amp;custom_title=Public%20activity&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,issues,contribs&amp;show=prs_merged&amp;line_height=43" alt="Public activity, commits, pull requests and merges">
+  <img width="402" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jotavioms&amp;bg_color=1b1e22&amp;border_color=383f47&amp;title_color=f1f4f7&amp;text_color=c0ccd6&amp;icon_color=94b7cd&amp;border_radius=12&amp;disable_animations=true&amp;card_width=300&amp;custom_title=Languages%20by%20code%20size&amp;layout=donut&amp;langs_count=5" alt="Top five languages in public repositories by code size">
 </p>
 
- ### My Tools
-<p align="center">
- <img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git"/>
- <img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github"/>
- <img src="https://img.shields.io/badge/-Bower-black?style=flat-square&logo=bower"/>
- <img src="https://img.shields.io/badge/-Yarn-black?style=flat-square&logo=yarn"/>
- <img src="https://img.shields.io/badge/-Webpack-black?style=flat-square&logo=webpack"/>
- <img src="https://img.shields.io/badge/-Gulp-black?style=flat-square&logo=gulp"/>
- <img src="https://img.shields.io/badge/-Homebrew-black?style=flat-square&logo=homebrew"/>
- <img src="https://img.shields.io/badge/-NPM-black?style=flat-square&logo=npm"/>
- <img src="https://img.shields.io/badge/-NVM-black?style=flat-square&logo=nvm"/>
- <img src="https://img.shields.io/badge/-CircleCI-black?style=flat-square&logo=circleci"/>
- <img src="https://img.shields.io/badge/-Netlify-black?style=flat-square&logo=netlify"/>
- <img src="https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql"/>
- <img src="https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql"/>
- <img src="https://img.shields.io/badge/-MariaDB-black?style=flat-square&logo=mariadb"/>
- <img src="https://img.shields.io/badge/-GraphQL-black?style=flat-square&logo=graphql"/>
- <img src="https://img.shields.io/badge/-Postman-black?style=flat-square&logo=postman"/>
- <img src="https://img.shields.io/badge/-Swagger-black?style=flat-square&logo=swagger"/>
- <img src="https://img.shields.io/badge/-Apps Script-black?style=flat-square&logo=googleappsscript"/>
- <img src="https://img.shields.io/badge/-Analytics-black?style=flat-square&logo=googleanalytics"/>
- <img src="https://img.shields.io/badge/-GTM-black?style=flat-square&logo=googletagmanager"/>
- <img src="https://img.shields.io/badge/-Hotjar-black?style=flat-square&logo=hotjar"/>
- <img src="https://img.shields.io/badge/-Lighthouse-black?style=flat-square&logo=lighthouse"/>
- <img src="https://img.shields.io/badge/-Kibana-black?style=flat-square&logo=kibana"/>
- <img src="https://img.shields.io/badge/-SonarCloud-black?style=flat-square&logo=sonarcloud"/>
- <img src="https://img.shields.io/badge/-Debian-black?style=flat-square&logo=debian"/>
- <img src="https://img.shields.io/badge/-Kali-black?style=flat-square&logo=kalilinux"/>
- <img src="https://img.shields.io/badge/-Ubuntu-black?style=flat-square&logo=ubuntu"/>
- <img src="https://img.shields.io/badge/-Burp Suite-black?style=flat-square&logo=burpsuite"/>
- <img src="https://img.shields.io/badge/-Metasploit Framework-black?style=flat-square&logo=metasploit"/>
- <img src="https://img.shields.io/badge/-Wireshark-black?style=flat-square&logo=wireshark"/>
- <img src="https://img.shields.io/badge/-Excalidraw-black?style=flat-square&logo=excalidraw"/>
- <img src="https://img.shields.io/badge/-Figma-black?style=flat-square&logo=figma"/>
- <img src="https://img.shields.io/badge/-Notion-black?style=flat-square&logo=notion"/>
- <img src="https://img.shields.io/badge/-Jira-black?style=flat-square&logo=jirasoftware"/>
+#### Languages & formats
+
+<p>
+  <img src="./assets/icons/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript">
+  <img src="./assets/icons/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">
+  <img src="./assets/icons/python.svg" width="44" height="44" alt="Python" title="Python">
+  <img src="./assets/icons/ruby.svg" width="44" height="44" alt="Ruby" title="Ruby">
+  <img src="./assets/icons/java.svg" width="44" height="44" alt="Java" title="Java">
+  <img src="./assets/icons/php.svg" width="44" height="44" alt="PHP" title="PHP">
+  <img src="./assets/icons/c.svg" width="44" height="44" alt="C" title="C">
+  <img src="./assets/icons/cplusplus.svg" width="44" height="44" alt="C++" title="C++">
+  <img src="./assets/icons/gnubash.svg" width="44" height="44" alt="Bash" title="Bash">
+  <img src="./assets/icons/json.svg" width="44" height="44" alt="JSON" title="JSON">
 </p>
 
-### My Stats
-<p align="center">
- <a href="https://github.com/anuraghazra/github-readme-stats">
-   <img height=180 align="auto" src="https://github-readme-stats.vercel.app/api?username=jotavioms&show_icons=true&theme=dark" />
- </a>
- <a href="https://github.com/anuraghazra/github-readme-stats">
-   <img height=180 align="auto" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jotavioms&theme=dark&layout=compact&langs_count=8&card_width=300" />
- </a>
+#### Web & runtimes
+
+<p>
+  <img src="./assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5">
+  <img src="./assets/icons/css3.svg" width="44" height="44" alt="CSS3" title="CSS3">
+  <img src="./assets/icons/nodedotjs.svg" width="44" height="44" alt="Node.js" title="Node.js">
+  <img src="./assets/icons/react.svg" width="44" height="44" alt="React" title="React">
+  <img src="./assets/icons/redux.svg" width="44" height="44" alt="Redux" title="Redux">
+  <img src="./assets/icons/emberdotjs.svg" width="44" height="44" alt="Ember.js" title="Ember.js">
+  <img src="./assets/icons/angular.svg" width="44" height="44" alt="Angular" title="Angular">
+  <img src="./assets/icons/jquery.svg" width="44" height="44" alt="jQuery" title="jQuery">
+  <img src="./assets/icons/bootstrap.svg" width="44" height="44" alt="Bootstrap" title="Bootstrap">
+  <img src="./assets/icons/formik.svg" width="44" height="44" alt="Formik" title="Formik">
+  <img src="./assets/icons/wordpress.svg" width="44" height="44" alt="WordPress" title="WordPress">
 </p>
 
+#### Data & APIs
 
+<p>
+  <img src="./assets/icons/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL">
+  <img src="./assets/icons/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL">
+  <img src="./assets/icons/mariadb.svg" width="44" height="44" alt="MariaDB" title="MariaDB">
+  <img src="./assets/icons/graphql.svg" width="44" height="44" alt="GraphQL" title="GraphQL">
+  <img src="./assets/icons/swagger.svg" width="44" height="44" alt="Swagger" title="Swagger">
+  <img src="./assets/icons/postman.svg" width="44" height="44" alt="Postman" title="Postman">
+</p>
+
+#### Build & delivery
+
+<p>
+  <img src="./assets/icons/git.svg" width="44" height="44" alt="Git" title="Git">
+  <img src="./assets/icons/github.svg" width="44" height="44" alt="GitHub" title="GitHub">
+  <img src="./assets/icons/npm.svg" width="44" height="44" alt="npm" title="npm">
+  <img src="./assets/icons/yarn.svg" width="44" height="44" alt="Yarn" title="Yarn">
+  <img src="./assets/icons/bower.svg" width="44" height="44" alt="Bower" title="Bower">
+  <img src="./assets/icons/nvm.svg" width="44" height="44" alt="nvm" title="nvm">
+  <img src="./assets/icons/webpack.svg" width="44" height="44" alt="Webpack" title="Webpack">
+  <img src="./assets/icons/gulp.svg" width="44" height="44" alt="Gulp" title="Gulp">
+  <img src="./assets/icons/circleci.svg" width="44" height="44" alt="CircleCI" title="CircleCI">
+  <img src="./assets/icons/netlify.svg" width="44" height="44" alt="Netlify" title="Netlify">
+</p>
+
+#### Testing & quality
+
+<p>
+  <img src="./assets/icons/jest.svg" width="44" height="44" alt="Jest" title="Jest">
+  <img src="./assets/icons/selenium.svg" width="44" height="44" alt="Selenium" title="Selenium">
+  <img src="./assets/icons/sonarqubecloud.svg" width="44" height="44" alt="SonarCloud" title="SonarCloud">
+  <img src="./assets/icons/lighthouse.svg" width="44" height="44" alt="Lighthouse" title="Lighthouse">
+</p>
+
+#### Systems & monitoring
+
+<p>
+  <img src="./assets/icons/debian.svg" width="44" height="44" alt="Debian" title="Debian">
+  <img src="./assets/icons/ubuntu.svg" width="44" height="44" alt="Ubuntu" title="Ubuntu">
+  <img src="./assets/icons/homebrew.svg" width="44" height="44" alt="Homebrew" title="Homebrew">
+  <img src="./assets/icons/kibana.svg" width="44" height="44" alt="Kibana" title="Kibana">
+  <img src="./assets/icons/googleanalytics.svg" width="44" height="44" alt="Google Analytics" title="Google Analytics">
+  <img src="./assets/icons/googletagmanager.svg" width="44" height="44" alt="Google Tag Manager" title="Google Tag Manager">
+  <img src="./assets/icons/hotjar.svg" width="44" height="44" alt="Hotjar" title="Hotjar">
+</p>
+
+#### Cybersecurity
+
+<p>
+  <img src="./assets/icons/kalilinux.svg" width="44" height="44" alt="Kali Linux" title="Kali Linux">
+  <img src="./assets/icons/burpsuite.svg" width="44" height="44" alt="Burp Suite" title="Burp Suite">
+  <img src="./assets/icons/metasploit.svg" width="44" height="44" alt="Metasploit Framework" title="Metasploit Framework">
+  <img src="./assets/icons/wireshark.svg" width="44" height="44" alt="Wireshark" title="Wireshark">
+</p>
+
+#### Productivity & design
+
+<p>
+  <img src="./assets/icons/googleappsscript.svg" width="44" height="44" alt="Google Apps Script" title="Google Apps Script">
+  <img src="./assets/icons/jira.svg" width="44" height="44" alt="Jira" title="Jira">
+  <img src="./assets/icons/notion.svg" width="44" height="44" alt="Notion" title="Notion">
+  <img src="./assets/icons/figma.svg" width="44" height="44" alt="Figma" title="Figma">
+  <img src="./assets/icons/excalidraw.svg" width="44" height="44" alt="Excalidraw" title="Excalidraw">
+</p>
